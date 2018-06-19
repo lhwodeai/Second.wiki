@@ -1,5 +1,5 @@
 1、new Thread的弊端
-执行一个异步任务你还只是如下new Thread吗？
+执行一个异步任务你还只****是如下new Thread吗？
 new Thread(new Runnable() {
  
   @Override
